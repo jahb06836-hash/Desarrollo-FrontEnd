@@ -1,0 +1,113 @@
+/* Configuraciones Generales */
+:root {
+    --primary: #3498db;
+    --admin-color: #2c3e50;
+    --vendedor-color: #e67e22;
+    --cliente-color: #27ae60;
+    --bg-light: #f4f7f6;
+    --white: #ffffff;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background-color: var(--bg-light);
+    color: #333;
+}
+
+/* Estilos del Login */
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: var(--admin-color);
+}
+
+.login-box {
+    background: var(--white);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    width: 350px;
+    text-align: center;
+}
+
+/* Layout con Sidebar (Admin y Vendedor) */
+.wrapper {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 260px;
+    color: var(--white);
+    padding: 20px;
+    flex-shrink: 0;
+}
+
+.sidebar.admin { background-color: var(--admin-color); }
+.sidebar.vendedor { background-color: var(--vendedor-color); }
+
+.content {
+    flex-grow: 1;
+    padding: 40px;
+}
+
+/* Formularios y Tablas */
+.card {
+    background: var(--white);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    max-width: 600px;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-admin { background: var(--primary); color: white; }
+.btn-cliente { background: var(--cliente-color); color: white; }
+
+/* Grid de Productos (Cliente) */
+.grid-productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.producto-card {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #eee;
+    text-align: center;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th, td {
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+    text-align: left;
+}
